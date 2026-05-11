@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: hwb(0 100% 0%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  max-width: 600px;
+  background-color: rgb(21, 97, 116);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(43, 32, 32, 0.3);
+  margin-bottom: 20px;
+}
+
+.bagian-kiri {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(81, 166, 206);
+  width: 50%;
+  padding: 20px;
+}
+
+.bagian-kanan {
+  background-color: rgb(11, 11, 80)
+  width: 50%;
+  padding: 20px;
+}
+
+.bagian-kanan p, .bagian-kanan h1 {
+  color: white;
+}
+
+.bagian-kanan h1 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.img-container {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  background-image: url("foto aku.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+}
+
+.kotak-bawah {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(25, 51, 105);
+  border-radius: 10px;
+  padding: 15px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.foto-kelas {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.teks-bawah {
+  color: white;
+}
+
+.teks-bawah h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}

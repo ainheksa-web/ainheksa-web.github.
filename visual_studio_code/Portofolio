@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+  <html>
+     <head>
+      <body>
+        <title>my portofolio</title>
+         <link rel="stylesheet" href="style.css">
+       </head>
+       <body>
+                <div class=" main-container">
+                  <div class="bagian-kiri">
+                     <div class="img-container">
+
+                     </div>
+                   </div>
+                   <div class="bagian-kanan">
+                    <h1>Portofolio</h1>
+                    <p>Heksa Ain Batrysia Tihani
+                    </p>
+                    <p> 9 zainab</p>
+                 </div> 
+      </head>
+   </html>
+
+  
